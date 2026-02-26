@@ -180,6 +180,7 @@ Modern dark music player with animated controls and dynamic playlist.
 👨‍💻 Author
 
 Preet Chaudhary
+
 Web Developer
 
 📜 License
